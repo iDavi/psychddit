@@ -1,0 +1,3 @@
+# Core tool runs on the Python standard library -- nothing required.
+# Optional extras:
+vaderSentiment>=3.3.2   # adds vader_compound sentiment feature

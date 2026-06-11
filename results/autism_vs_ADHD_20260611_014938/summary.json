@@ -1,0 +1,3570 @@
+{
+  "subreddit": "autism",
+  "n_docs": 297,
+  "params": {
+    "limit": 300,
+    "sort": "new",
+    "time": "all",
+    "comments": 0,
+    "min_words": 10,
+    "unit": "post",
+    "boot": 1000,
+    "vader": false,
+    "custom_lexicons": null
+  },
+  "aggregates": {
+    "word_count": {
+      "n": 297,
+      "mean": 220.798,
+      "sd": 202.2044,
+      "median": 168
+    },
+    "sentence_count": {
+      "n": 297,
+      "mean": 12.6667,
+      "sd": 11.5252,
+      "median": 9
+    },
+    "words_per_sentence": {
+      "n": 297,
+      "mean": 18.9893,
+      "sd": 14.4169,
+      "median": 16.833
+    },
+    "sd_sentence_length": {
+      "n": 297,
+      "mean": 13.1786,
+      "sd": 19.9107,
+      "median": 10.09
+    },
+    "avg_word_length": {
+      "n": 297,
+      "mean": 4.2645,
+      "sd": 0.3739,
+      "median": 4.215
+    },
+    "rate_long_words": {
+      "n": 297,
+      "mean": 172.6179,
+      "sd": 53.6851,
+      "median": 166.667
+    },
+    "flesch_reading_ease": {
+      "n": 297,
+      "mean": 65.9369,
+      "sd": 16.9011,
+      "median": 67.93
+    },
+    "fk_grade_level": {
+      "n": 297,
+      "mean": 8.78,
+      "sd": 5.6194,
+      "median": 7.97
+    },
+    "gunning_fog": {
+      "n": 297,
+      "mean": 11.7179,
+      "sd": 5.8352,
+      "median": 11.1
+    },
+    "smog": {
+      "n": 297,
+      "mean": 10.639,
+      "sd": 2.2325,
+      "median": 10.5
+    },
+    "coleman_liau": {
+      "n": 297,
+      "mean": 7.4007,
+      "sd": 2.1779,
+      "median": 7.27
+    },
+    "ari": {
+      "n": 297,
+      "mean": 8.1506,
+      "sd": 7.1486,
+      "median": 7.25
+    },
+    "type_token_ratio": {
+      "n": 297,
+      "mean": 0.6324,
+      "sd": 0.1228,
+      "median": 0.6207
+    },
+    "mattr_50": {
+      "n": 265,
+      "mean": 0.8104,
+      "sd": 0.0398,
+      "median": 0.81
+    },
+    "mtld": {
+      "n": 265,
+      "mean": 89.7943,
+      "sd": 25.9914,
+      "median": 86.88
+    },
+    "hdd_42": {
+      "n": 265,
+      "mean": 0.8378,
+      "sd": 0.0333,
+      "median": 0.839
+    },
+    "word_entropy": {
+      "n": 297,
+      "mean": 6.2278,
+      "sd": 0.8267,
+      "median": 6.323
+    },
+    "norm_entropy": {
+      "n": 297,
+      "mean": 0.9479,
+      "sd": 0.0239,
+      "median": 0.9499
+    },
+    "compression_ratio": {
+      "n": 277,
+      "mean": 0.5105,
+      "sd": 0.0548,
+      "median": 0.4995
+    },
+    "repeated_bigram_prop": {
+      "n": 297,
+      "mean": 0.0625,
+      "sd": 0.039,
+      "median": 0.0602
+    },
+    "rate_exclamations": {
+      "n": 297,
+      "mean": 1.7745,
+      "sd": 5.7904,
+      "median": 0.0
+    },
+    "rate_questions": {
+      "n": 297,
+      "mean": 13.5071,
+      "sd": 17.7683,
+      "median": 7.752
+    },
+    "rate_ellipses": {
+      "n": 297,
+      "mean": 1.3818,
+      "sd": 5.3431,
+      "median": 0.0
+    },
+    "rate_allcaps": {
+      "n": 297,
+      "mean": 4.3972,
+      "sd": 12.5306,
+      "median": 0.0
+    },
+    "rate_emoji": {
+      "n": 297,
+      "mean": 1.2585,
+      "sd": 4.6209,
+      "median": 0.0
+    },
+    "rate_articles": {
+      "n": 297,
+      "mean": 45.5563,
+      "sd": 23.216,
+      "median": 43.011
+    },
+    "rate_prepositions": {
+      "n": 297,
+      "mean": 109.9034,
+      "sd": 31.313,
+      "median": 109.756
+    },
+    "rate_aux_verbs": {
+      "n": 297,
+      "mean": 80.5566,
+      "sd": 30.1122,
+      "median": 80.994
+    },
+    "rate_common_adverbs": {
+      "n": 297,
+      "mean": 46.2102,
+      "sd": 25.6778,
+      "median": 45.643
+    },
+    "rate_conjunctions": {
+      "n": 297,
+      "mean": 76.3357,
+      "sd": 25.5366,
+      "median": 75.949
+    },
+    "rate_impersonal_pronouns": {
+      "n": 297,
+      "mean": 60.6275,
+      "sd": 29.0824,
+      "median": 57.971
+    },
+    "rate_intensifiers": {
+      "n": 297,
+      "mean": 13.6103,
+      "sd": 13.131,
+      "median": 11.299
+    },
+    "analytic_thinking": {
+      "n": 297,
+      "mean": 6.9086,
+      "sd": 8.3732,
+      "median": 3.77
+    },
+    "i_we_ratio": {
+      "n": 292,
+      "mean": 0.9494,
+      "sd": 0.1498,
+      "median": 1.0
+    },
+    "self_other_ratio": {
+      "n": 296,
+      "mean": 0.7727,
+      "sd": 0.2259,
+      "median": 0.8462
+    },
+    "sentence_initial_i": {
+      "n": 297,
+      "mean": 0.3258,
+      "sd": 0.2139,
+      "median": 0.3333
+    },
+    "cohesion_adjacent_overlap": {
+      "n": 297,
+      "mean": 0.0383,
+      "sd": 0.0452,
+      "median": 0.0268
+    },
+    "rate_connective_causal": {
+      "n": 297,
+      "mean": 4.6512,
+      "sd": 6.3661,
+      "median": 1.89
+    },
+    "rate_connective_adversative": {
+      "n": 297,
+      "mean": 11.0612,
+      "sd": 8.6755,
+      "median": 10.0
+    },
+    "rate_connective_temporal": {
+      "n": 297,
+      "mean": 9.9614,
+      "sd": 11.1885,
+      "median": 8.639
+    },
+    "rate_connective_additive": {
+      "n": 297,
+      "mean": 2.8831,
+      "sd": 5.5125,
+      "median": 0.0
+    },
+    "rate_absolutist": {
+      "n": 297,
+      "mean": 12.2877,
+      "sd": 12.5098,
+      "median": 10.05
+    },
+    "rate_pronoun_1st_singular": {
+      "n": 297,
+      "mean": 94.3755,
+      "sd": 41.4423,
+      "median": 97.744
+    },
+    "rate_pronoun_1st_plural": {
+      "n": 297,
+      "mean": 3.1275,
+      "sd": 7.7305,
+      "median": 0.0
+    },
+    "rate_pronoun_2nd": {
+      "n": 297,
+      "mean": 9.3798,
+      "sd": 16.8957,
+      "median": 0.0
+    },
+    "rate_pronoun_3rd": {
+      "n": 297,
+      "mean": 16.3905,
+      "sd": 21.1697,
+      "median": 9.091
+    },
+    "rate_negative_emotion": {
+      "n": 297,
+      "mean": 9.7516,
+      "sd": 12.1663,
+      "median": 6.431
+    },
+    "rate_positive_emotion": {
+      "n": 297,
+      "mean": 8.1534,
+      "sd": 11.2141,
+      "median": 4.975
+    },
+    "rate_anxiety_words": {
+      "n": 297,
+      "mean": 4.0855,
+      "sd": 7.5665,
+      "median": 0.0
+    },
+    "rate_anger_words": {
+      "n": 297,
+      "mean": 2.6688,
+      "sd": 6.1069,
+      "median": 0.0
+    },
+    "rate_sadness_words": {
+      "n": 297,
+      "mean": 2.5982,
+      "sd": 5.5841,
+      "median": 0.0
+    },
+    "rate_cognitive_process": {
+      "n": 297,
+      "mean": 27.1485,
+      "sd": 19.216,
+      "median": 24.823
+    },
+    "rate_tentative": {
+      "n": 297,
+      "mean": 6.314,
+      "sd": 7.964,
+      "median": 3.509
+    },
+    "rate_certainty": {
+      "n": 297,
+      "mean": 12.5946,
+      "sd": 12.3438,
+      "median": 10.695
+    },
+    "rate_negations": {
+      "n": 297,
+      "mean": 22.8541,
+      "sd": 16.5476,
+      "median": 22.222
+    },
+    "rate_social": {
+      "n": 297,
+      "mean": 24.7616,
+      "sd": 22.611,
+      "median": 20.833
+    },
+    "rate_body_health": {
+      "n": 297,
+      "mean": 8.7721,
+      "sd": 13.4281,
+      "median": 4.098
+    },
+    "rate_death": {
+      "n": 297,
+      "mean": 0.4469,
+      "sd": 2.7417,
+      "median": 0.0
+    },
+    "rate_focus_past": {
+      "n": 297,
+      "mean": 13.4963,
+      "sd": 16.3274,
+      "median": 10.225
+    },
+    "rate_focus_present": {
+      "n": 297,
+      "mean": 21.8051,
+      "sd": 16.7986,
+      "median": 18.957
+    },
+    "rate_focus_future": {
+      "n": 297,
+      "mean": 3.5743,
+      "sd": 6.6551,
+      "median": 0.0
+    },
+    "rate_swear": {
+      "n": 297,
+      "mean": 0.5742,
+      "sd": 1.7552,
+      "median": 0.0
+    },
+    "rate_dx_anhedonia": {
+      "n": 297,
+      "mean": 0.0439,
+      "sd": 0.575,
+      "median": 0.0
+    },
+    "rate_dx_hopelessness": {
+      "n": 297,
+      "mean": 0.4299,
+      "sd": 2.9035,
+      "median": 0.0
+    },
+    "rate_dx_worthlessness_guilt": {
+      "n": 297,
+      "mean": 0.4105,
+      "sd": 2.1767,
+      "median": 0.0
+    },
+    "rate_dx_fatigue_energy": {
+      "n": 297,
+      "mean": 1.0621,
+      "sd": 3.5782,
+      "median": 0.0
+    },
+    "rate_dx_sleep_disturbance": {
+      "n": 297,
+      "mean": 0.4284,
+      "sd": 2.9118,
+      "median": 0.0
+    },
+    "rate_dx_appetite_eating": {
+      "n": 297,
+      "mean": 0.05,
+      "sd": 0.6099,
+      "median": 0.0
+    },
+    "rate_dx_concentration": {
+      "n": 297,
+      "mean": 0.038,
+      "sd": 0.3914,
+      "median": 0.0
+    },
+    "rate_dx_psychomotor_restless": {
+      "n": 297,
+      "mean": 0.0693,
+      "sd": 0.679,
+      "median": 0.0
+    },
+    "rate_dx_irritability": {
+      "n": 297,
+      "mean": 0.0263,
+      "sd": 0.4058,
+      "median": 0.0
+    },
+    "rate_dx_panic_somatic": {
+      "n": 297,
+      "mean": 0.2416,
+      "sd": 1.6889,
+      "median": 0.0
+    },
+    "rate_dx_worry_rumination": {
+      "n": 297,
+      "mean": 0.2714,
+      "sd": 1.3023,
+      "median": 0.0
+    },
+    "rate_dx_emptiness": {
+      "n": 297,
+      "mean": 0.0786,
+      "sd": 0.5706,
+      "median": 0.0
+    },
+    "rate_dx_identity_disturbance": {
+      "n": 297,
+      "mean": 0.0224,
+      "sd": 0.2853,
+      "median": 0.0
+    },
+    "rate_dx_abandonment": {
+      "n": 297,
+      "mean": 0.1715,
+      "sd": 1.0405,
+      "median": 0.0
+    },
+    "rate_dx_dissociation": {
+      "n": 297,
+      "mean": 0.1115,
+      "sd": 1.1083,
+      "median": 0.0
+    },
+    "rate_dx_emotional_dysregulation": {
+      "n": 297,
+      "mean": 0.6243,
+      "sd": 4.6038,
+      "median": 0.0
+    },
+    "rate_dx_impulsivity": {
+      "n": 297,
+      "mean": 0.0271,
+      "sd": 0.3169,
+      "median": 0.0
+    },
+    "rate_dx_self_harm": {
+      "n": 297,
+      "mean": 0.075,
+      "sd": 0.7892,
+      "median": 0.0
+    },
+    "rate_dx_suicidality": {
+      "n": 297,
+      "mean": 0.0568,
+      "sd": 0.5899,
+      "median": 0.0
+    },
+    "rate_dx_burdensomeness": {
+      "n": 297,
+      "mean": 0.124,
+      "sd": 0.9832,
+      "median": 0.0
+    },
+    "rate_dx_thwarted_belonging": {
+      "n": 297,
+      "mean": 0.2015,
+      "sd": 1.0466,
+      "median": 0.0
+    },
+    "rate_dx_trauma_ptsd": {
+      "n": 297,
+      "mean": 0.5283,
+      "sd": 3.1142,
+      "median": 0.0
+    },
+    "rate_dx_paranoia_persecution": {
+      "n": 297,
+      "mean": 0.0944,
+      "sd": 0.8036,
+      "median": 0.0
+    },
+    "rate_dx_obsessions_compulsions": {
+      "n": 297,
+      "mean": 0.0849,
+      "sd": 0.7024,
+      "median": 0.0
+    },
+    "rate_dx_mania_activation": {
+      "n": 297,
+      "mean": 0.0,
+      "sd": 0.0,
+      "median": 0.0
+    },
+    "rate_dx_substance_use": {
+      "n": 297,
+      "mean": 0.2123,
+      "sd": 2.0946,
+      "median": 0.0
+    },
+    "distortion_catastrophizing": {
+      "n": 297,
+      "mean": 0.0032,
+      "sd": 0.0557,
+      "median": 0.0
+    },
+    "distortion_dichotomous_reasoning": {
+      "n": 297,
+      "mean": 0.5105,
+      "sd": 2.2128,
+      "median": 0.0
+    },
+    "distortion_disqualifying_positive": {
+      "n": 297,
+      "mean": 0.0131,
+      "sd": 0.174,
+      "median": 0.0
+    },
+    "distortion_emotional_reasoning": {
+      "n": 297,
+      "mean": 0.0637,
+      "sd": 0.8157,
+      "median": 0.0
+    },
+    "distortion_fortune_telling": {
+      "n": 297,
+      "mean": 0.0333,
+      "sd": 0.3464,
+      "median": 0.0
+    },
+    "distortion_labeling": {
+      "n": 297,
+      "mean": 0.0118,
+      "sd": 0.2029,
+      "median": 0.0
+    },
+    "distortion_magnification": {
+      "n": 297,
+      "mean": 0.0708,
+      "sd": 0.5872,
+      "median": 0.0
+    },
+    "distortion_mental_filtering": {
+      "n": 297,
+      "mean": 0.0,
+      "sd": 0.0,
+      "median": 0.0
+    },
+    "distortion_mindreading": {
+      "n": 297,
+      "mean": 0.0352,
+      "sd": 0.4341,
+      "median": 0.0
+    },
+    "distortion_overgeneralizing": {
+      "n": 297,
+      "mean": 0.1844,
+      "sd": 1.0239,
+      "median": 0.0
+    },
+    "distortion_personalizing": {
+      "n": 297,
+      "mean": 0.0429,
+      "sd": 0.41,
+      "median": 0.0
+    },
+    "distortion_should_statements": {
+      "n": 297,
+      "mean": 0.1753,
+      "sd": 1.3774,
+      "median": 0.0
+    },
+    "distortions_total": {
+      "n": 297,
+      "mean": 1.1443,
+      "sd": 3.3083,
+      "median": 0.0
+    },
+    "rigidity_index": {
+      "n": 297,
+      "mean": 18.5683,
+      "sd": 25.119,
+      "median": 14.286
+    },
+    "negativity_index": {
+      "n": 297,
+      "mean": 1.5982,
+      "sd": 16.5257,
+      "median": 0.0
+    }
+  },
+  "circadian": {
+    "n": 297,
+    "histogram": [
+      17,
+      23,
+      13,
+      11,
+      17,
+      8,
+      7,
+      4,
+      8,
+      5,
+      7,
+      8,
+      10,
+      10,
+      12,
+      16,
+      11,
+      12,
+      17,
+      15,
+      20,
+      16,
+      11,
+      19
+    ],
+    "night_share": 0.4007
+  },
+  "compare_subreddit": "ADHD",
+  "compare_n_docs": 300,
+  "compare_aggregates": {
+    "word_count": {
+      "n": 300,
+      "mean": 162.9533,
+      "sd": 82.0589,
+      "median": 140.0
+    },
+    "sentence_count": {
+      "n": 300,
+      "mean": 10.6567,
+      "sd": 6.0923,
+      "median": 9.0
+    },
+    "words_per_sentence": {
+      "n": 300,
+      "mean": 16.6845,
+      "sd": 7.3967,
+      "median": 15.2305
+    },
+    "sd_sentence_length": {
+      "n": 300,
+      "mean": 11.37,
+      "sd": 9.956,
+      "median": 9.1515
+    },
+    "avg_word_length": {
+      "n": 300,
+      "mean": 4.272,
+      "sd": 0.3124,
+      "median": 4.2455
+    },
+    "rate_long_words": {
+      "n": 300,
+      "mean": 178.0138,
+      "sd": 48.8079,
+      "median": 172.2605
+    },
+    "flesch_reading_ease": {
+      "n": 300,
+      "mean": 67.9216,
+      "sd": 11.6394,
+      "median": 69.28
+    },
+    "fk_grade_level": {
+      "n": 300,
+      "mean": 7.9306,
+      "sd": 3.121,
+      "median": 7.55
+    },
+    "gunning_fog": {
+      "n": 300,
+      "mean": 11.1054,
+      "sd": 3.2793,
+      "median": 10.63
+    },
+    "smog": {
+      "n": 300,
+      "mean": 10.6045,
+      "sd": 1.9637,
+      "median": 10.375
+    },
+    "coleman_liau": {
+      "n": 300,
+      "mean": 7.3023,
+      "sd": 1.9103,
+      "median": 7.14
+    },
+    "ari": {
+      "n": 300,
+      "mean": 7.0334,
+      "sd": 3.8255,
+      "median": 6.52
+    },
+    "type_token_ratio": {
+      "n": 300,
+      "mean": 0.6619,
+      "sd": 0.0848,
+      "median": 0.6599
+    },
+    "mattr_50": {
+      "n": 300,
+      "mean": 0.8197,
+      "sd": 0.039,
+      "median": 0.8242
+    },
+    "mtld": {
+      "n": 300,
+      "mean": 93.6693,
+      "sd": 24.6613,
+      "median": 92.95
+    },
+    "hdd_42": {
+      "n": 300,
+      "mean": 0.8432,
+      "sd": 0.0301,
+      "median": 0.8495
+    },
+    "word_entropy": {
+      "n": 300,
+      "mean": 6.2519,
+      "sd": 0.4774,
+      "median": 6.2255
+    },
+    "norm_entropy": {
+      "n": 300,
+      "mean": 0.9541,
+      "sd": 0.0169,
+      "median": 0.9556
+    },
+    "compression_ratio": {
+      "n": 300,
+      "mean": 0.5252,
+      "sd": 0.0399,
+      "median": 0.5212
+    },
+    "repeated_bigram_prop": {
+      "n": 300,
+      "mean": 0.0499,
+      "sd": 0.0331,
+      "median": 0.0447
+    },
+    "rate_exclamations": {
+      "n": 300,
+      "mean": 2.8203,
+      "sd": 7.1606,
+      "median": 0.0
+    },
+    "rate_questions": {
+      "n": 300,
+      "mean": 12.615,
+      "sd": 12.2066,
+      "median": 10.256
+    },
+    "rate_ellipses": {
+      "n": 300,
+      "mean": 1.6788,
+      "sd": 4.9455,
+      "median": 0.0
+    },
+    "rate_allcaps": {
+      "n": 300,
+      "mean": 7.8538,
+      "sd": 11.8932,
+      "median": 3.617
+    },
+    "rate_emoji": {
+      "n": 300,
+      "mean": 0.7848,
+      "sd": 3.6075,
+      "median": 0.0
+    },
+    "rate_articles": {
+      "n": 300,
+      "mean": 43.1834,
+      "sd": 19.0789,
+      "median": 41.667
+    },
+    "rate_prepositions": {
+      "n": 300,
+      "mean": 116.5039,
+      "sd": 29.6639,
+      "median": 115.7455
+    },
+    "rate_aux_verbs": {
+      "n": 300,
+      "mean": 78.9594,
+      "sd": 26.1189,
+      "median": 77.7735
+    },
+    "rate_common_adverbs": {
+      "n": 300,
+      "mean": 46.048,
+      "sd": 22.416,
+      "median": 45.9475
+    },
+    "rate_conjunctions": {
+      "n": 300,
+      "mean": 72.7963,
+      "sd": 21.4961,
+      "median": 72.1445
+    },
+    "rate_impersonal_pronouns": {
+      "n": 300,
+      "mean": 60.1703,
+      "sd": 25.2224,
+      "median": 58.086
+    },
+    "rate_intensifiers": {
+      "n": 300,
+      "mean": 11.5131,
+      "sd": 10.156,
+      "median": 10.87
+    },
+    "analytic_thinking": {
+      "n": 300,
+      "mean": 7.9285,
+      "sd": 7.867,
+      "median": 6.47
+    },
+    "i_we_ratio": {
+      "n": 300,
+      "mean": 0.9765,
+      "sd": 0.1039,
+      "median": 1.0
+    },
+    "self_other_ratio": {
+      "n": 300,
+      "mean": 0.8361,
+      "sd": 0.1985,
+      "median": 0.9091
+    },
+    "sentence_initial_i": {
+      "n": 300,
+      "mean": 0.3127,
+      "sd": 0.1827,
+      "median": 0.3
+    },
+    "cohesion_adjacent_overlap": {
+      "n": 300,
+      "mean": 0.0319,
+      "sd": 0.0302,
+      "median": 0.0244
+    },
+    "rate_connective_causal": {
+      "n": 300,
+      "mean": 3.4681,
+      "sd": 5.3577,
+      "median": 0.0
+    },
+    "rate_connective_adversative": {
+      "n": 300,
+      "mean": 11.7293,
+      "sd": 9.3593,
+      "median": 11.236
+    },
+    "rate_connective_temporal": {
+      "n": 300,
+      "mean": 10.3462,
+      "sd": 9.9041,
+      "median": 9.2805
+    },
+    "rate_connective_additive": {
+      "n": 300,
+      "mean": 2.4644,
+      "sd": 4.1176,
+      "median": 0.0
+    },
+    "rate_absolutist": {
+      "n": 300,
+      "mean": 13.654,
+      "sd": 12.3667,
+      "median": 11.315
+    },
+    "rate_pronoun_1st_singular": {
+      "n": 300,
+      "mean": 93.7472,
+      "sd": 34.3093,
+      "median": 95.441
+    },
+    "rate_pronoun_1st_plural": {
+      "n": 300,
+      "mean": 1.4543,
+      "sd": 5.3546,
+      "median": 0.0
+    },
+    "rate_pronoun_2nd": {
+      "n": 300,
+      "mean": 10.1309,
+      "sd": 17.3655,
+      "median": 2.7585
+    },
+    "rate_pronoun_3rd": {
+      "n": 300,
+      "mean": 7.9654,
+      "sd": 13.5135,
+      "median": 0.0
+    },
+    "rate_negative_emotion": {
+      "n": 300,
+      "mean": 7.8203,
+      "sd": 10.995,
+      "median": 3.739
+    },
+    "rate_positive_emotion": {
+      "n": 300,
+      "mean": 8.1654,
+      "sd": 9.6501,
+      "median": 6.4
+    },
+    "rate_anxiety_words": {
+      "n": 300,
+      "mean": 3.8392,
+      "sd": 7.4429,
+      "median": 0.0
+    },
+    "rate_anger_words": {
+      "n": 300,
+      "mean": 1.5055,
+      "sd": 4.4127,
+      "median": 0.0
+    },
+    "rate_sadness_words": {
+      "n": 300,
+      "mean": 2.7959,
+      "sd": 5.9356,
+      "median": 0.0
+    },
+    "rate_cognitive_process": {
+      "n": 300,
+      "mean": 21.2401,
+      "sd": 15.5533,
+      "median": 19.3505
+    },
+    "rate_tentative": {
+      "n": 300,
+      "mean": 6.2524,
+      "sd": 7.6324,
+      "median": 3.7035
+    },
+    "rate_certainty": {
+      "n": 300,
+      "mean": 13.4557,
+      "sd": 12.1651,
+      "median": 11.4505
+    },
+    "rate_negations": {
+      "n": 300,
+      "mean": 20.8889,
+      "sd": 13.8215,
+      "median": 20.6015
+    },
+    "rate_social": {
+      "n": 300,
+      "mean": 12.715,
+      "sd": 14.7532,
+      "median": 8.811
+    },
+    "rate_body_health": {
+      "n": 300,
+      "mean": 19.4329,
+      "sd": 21.1678,
+      "median": 14.223
+    },
+    "rate_death": {
+      "n": 300,
+      "mean": 0.246,
+      "sd": 1.5811,
+      "median": 0.0
+    },
+    "rate_focus_past": {
+      "n": 300,
+      "mean": 14.7353,
+      "sd": 15.5406,
+      "median": 11.0905
+    },
+    "rate_focus_present": {
+      "n": 300,
+      "mean": 21.9709,
+      "sd": 16.0467,
+      "median": 19.5125
+    },
+    "rate_focus_future": {
+      "n": 300,
+      "mean": 4.4518,
+      "sd": 7.5371,
+      "median": 0.0
+    },
+    "rate_swear": {
+      "n": 300,
+      "mean": 0.476,
+      "sd": 1.7896,
+      "median": 0.0
+    },
+    "rate_dx_anhedonia": {
+      "n": 300,
+      "mean": 0.2165,
+      "sd": 1.6129,
+      "median": 0.0
+    },
+    "rate_dx_hopelessness": {
+      "n": 300,
+      "mean": 0.2639,
+      "sd": 1.6526,
+      "median": 0.0
+    },
+    "rate_dx_worthlessness_guilt": {
+      "n": 300,
+      "mean": 0.2617,
+      "sd": 1.3601,
+      "median": 0.0
+    },
+    "rate_dx_fatigue_energy": {
+      "n": 300,
+      "mean": 0.8397,
+      "sd": 3.0455,
+      "median": 0.0
+    },
+    "rate_dx_sleep_disturbance": {
+      "n": 300,
+      "mean": 0.4435,
+      "sd": 3.8795,
+      "median": 0.0
+    },
+    "rate_dx_appetite_eating": {
+      "n": 300,
+      "mean": 0.0492,
+      "sd": 0.4358,
+      "median": 0.0
+    },
+    "rate_dx_concentration": {
+      "n": 300,
+      "mean": 0.4236,
+      "sd": 2.0541,
+      "median": 0.0
+    },
+    "rate_dx_psychomotor_restless": {
+      "n": 300,
+      "mean": 0.2214,
+      "sd": 1.3414,
+      "median": 0.0
+    },
+    "rate_dx_irritability": {
+      "n": 300,
+      "mean": 0.0942,
+      "sd": 0.9812,
+      "median": 0.0
+    },
+    "rate_dx_panic_somatic": {
+      "n": 300,
+      "mean": 0.1519,
+      "sd": 1.0979,
+      "median": 0.0
+    },
+    "rate_dx_worry_rumination": {
+      "n": 300,
+      "mean": 0.3244,
+      "sd": 1.5307,
+      "median": 0.0
+    },
+    "rate_dx_emptiness": {
+      "n": 300,
+      "mean": 0.221,
+      "sd": 1.5162,
+      "median": 0.0
+    },
+    "rate_dx_identity_disturbance": {
+      "n": 300,
+      "mean": 0.0606,
+      "sd": 0.6954,
+      "median": 0.0
+    },
+    "rate_dx_abandonment": {
+      "n": 300,
+      "mean": 0.1077,
+      "sd": 1.0785,
+      "median": 0.0
+    },
+    "rate_dx_dissociation": {
+      "n": 300,
+      "mean": 0.096,
+      "sd": 0.9371,
+      "median": 0.0
+    },
+    "rate_dx_emotional_dysregulation": {
+      "n": 300,
+      "mean": 0.1766,
+      "sd": 1.1201,
+      "median": 0.0
+    },
+    "rate_dx_impulsivity": {
+      "n": 300,
+      "mean": 0.1039,
+      "sd": 0.6874,
+      "median": 0.0
+    },
+    "rate_dx_self_harm": {
+      "n": 300,
+      "mean": 0.0141,
+      "sd": 0.2436,
+      "median": 0.0
+    },
+    "rate_dx_suicidality": {
+      "n": 300,
+      "mean": 0.0,
+      "sd": 0.0,
+      "median": 0.0
+    },
+    "rate_dx_burdensomeness": {
+      "n": 300,
+      "mean": 0.0134,
+      "sd": 0.2328,
+      "median": 0.0
+    },
+    "rate_dx_thwarted_belonging": {
+      "n": 300,
+      "mean": 0.0933,
+      "sd": 0.6246,
+      "median": 0.0
+    },
+    "rate_dx_trauma_ptsd": {
+      "n": 300,
+      "mean": 0.1232,
+      "sd": 0.8788,
+      "median": 0.0
+    },
+    "rate_dx_paranoia_persecution": {
+      "n": 300,
+      "mean": 0.0357,
+      "sd": 0.4445,
+      "median": 0.0
+    },
+    "rate_dx_obsessions_compulsions": {
+      "n": 300,
+      "mean": 0.2162,
+      "sd": 1.5494,
+      "median": 0.0
+    },
+    "rate_dx_mania_activation": {
+      "n": 300,
+      "mean": 0.0827,
+      "sd": 0.8429,
+      "median": 0.0
+    },
+    "rate_dx_substance_use": {
+      "n": 300,
+      "mean": 0.7482,
+      "sd": 4.4502,
+      "median": 0.0
+    },
+    "distortion_catastrophizing": {
+      "n": 300,
+      "mean": 0.047,
+      "sd": 0.8132,
+      "median": 0.0
+    },
+    "distortion_dichotomous_reasoning": {
+      "n": 300,
+      "mean": 0.4824,
+      "sd": 1.8708,
+      "median": 0.0
+    },
+    "distortion_disqualifying_positive": {
+      "n": 300,
+      "mean": 0.0215,
+      "sd": 0.3725,
+      "median": 0.0
+    },
+    "distortion_emotional_reasoning": {
+      "n": 300,
+      "mean": 0.0474,
+      "sd": 0.5809,
+      "median": 0.0
+    },
+    "distortion_fortune_telling": {
+      "n": 300,
+      "mean": 0.0265,
+      "sd": 0.4582,
+      "median": 0.0
+    },
+    "distortion_labeling": {
+      "n": 300,
+      "mean": 0.0449,
+      "sd": 0.6448,
+      "median": 0.0
+    },
+    "distortion_magnification": {
+      "n": 300,
+      "mean": 0.0991,
+      "sd": 0.9345,
+      "median": 0.0
+    },
+    "distortion_mental_filtering": {
+      "n": 300,
+      "mean": 0.0,
+      "sd": 0.0,
+      "median": 0.0
+    },
+    "distortion_mindreading": {
+      "n": 300,
+      "mean": 0.0688,
+      "sd": 0.8596,
+      "median": 0.0
+    },
+    "distortion_overgeneralizing": {
+      "n": 300,
+      "mean": 0.2951,
+      "sd": 1.6951,
+      "median": 0.0
+    },
+    "distortion_personalizing": {
+      "n": 300,
+      "mean": 0.0,
+      "sd": 0.0,
+      "median": 0.0
+    },
+    "distortion_should_statements": {
+      "n": 300,
+      "mean": 0.1709,
+      "sd": 1.1337,
+      "median": 0.0
+    },
+    "distortions_total": {
+      "n": 300,
+      "mean": 1.3035,
+      "sd": 3.5125,
+      "median": 0.0
+    },
+    "rigidity_index": {
+      "n": 300,
+      "mean": 20.8573,
+      "sd": 25.0421,
+      "median": 17.2425
+    },
+    "negativity_index": {
+      "n": 300,
+      "mean": -0.3451,
+      "sd": 15.212,
+      "median": 0.0
+    }
+  },
+  "comparison": {
+    "word_count": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 220.798,
+      "sd_a": 202.2044,
+      "mean_b": 162.9533,
+      "sd_b": 82.0589,
+      "cohens_d": 0.376,
+      "hedges_g": 0.375,
+      "rank_biserial": 0.088,
+      "U": 48476.5,
+      "p": 0.062401874572225534,
+      "q_fdr": 0.18363980231254942
+    },
+    "sentence_count": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 12.6667,
+      "sd_a": 11.5252,
+      "mean_b": 10.6567,
+      "sd_b": 6.0923,
+      "cohens_d": 0.218,
+      "hedges_g": 0.218,
+      "rank_biserial": -0.008,
+      "U": 44185.5,
+      "p": 0.862429822923517,
+      "q_fdr": 0.9253153308450234
+    },
+    "words_per_sentence": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 18.9893,
+      "sd_a": 14.4169,
+      "mean_b": 16.6845,
+      "sd_b": 7.3967,
+      "cohens_d": 0.201,
+      "hedges_g": 0.201,
+      "rank_biserial": 0.135,
+      "U": 50576.5,
+      "p": 0.0042359677871318,
+      "q_fdr": 0.025664981298504436
+    },
+    "sd_sentence_length": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 13.1786,
+      "sd_a": 19.9107,
+      "mean_b": 11.37,
+      "sd_b": 9.956,
+      "cohens_d": 0.115,
+      "hedges_g": 0.115,
+      "rank_biserial": 0.082,
+      "U": 48193.5,
+      "p": 0.08379122879791064,
+      "q_fdr": 0.2212947837483281
+    },
+    "avg_word_length": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 4.2645,
+      "sd_a": 0.3739,
+      "mean_b": 4.272,
+      "sd_b": 0.3124,
+      "cohens_d": -0.022,
+      "hedges_g": -0.022,
+      "rank_biserial": -0.035,
+      "U": 42968.5,
+      "p": 0.4529318503482948,
+      "q_fdr": 0.6390682272037584
+    },
+    "rate_long_words": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 172.6179,
+      "sd_a": 53.6851,
+      "mean_b": 178.0138,
+      "sd_b": 48.8079,
+      "cohens_d": -0.105,
+      "hedges_g": -0.105,
+      "rank_biserial": -0.071,
+      "U": 41392.5,
+      "p": 0.13401274432308694,
+      "q_fdr": 0.3067402814506212
+    },
+    "flesch_reading_ease": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 65.9369,
+      "sd_a": 16.9011,
+      "mean_b": 67.9216,
+      "sd_b": 11.6394,
+      "cohens_d": -0.137,
+      "hedges_g": -0.137,
+      "rank_biserial": -0.068,
+      "U": 41500.0,
+      "p": 0.14777290590343445,
+      "q_fdr": 0.3131285362154745
+    },
+    "fk_grade_level": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 8.78,
+      "sd_a": 5.6194,
+      "mean_b": 7.9306,
+      "sd_b": 3.121,
+      "cohens_d": 0.187,
+      "hedges_g": 0.187,
+      "rank_biserial": 0.126,
+      "U": 50162.0,
+      "p": 0.007737783969661116,
+      "q_fdr": 0.04194693415132079
+    },
+    "gunning_fog": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 11.7179,
+      "sd_a": 5.8352,
+      "mean_b": 11.1054,
+      "sd_b": 3.2793,
+      "cohens_d": 0.13,
+      "hedges_g": 0.129,
+      "rank_biserial": 0.068,
+      "U": 47565.5,
+      "p": 0.15240915811572006,
+      "q_fdr": 0.3131285362154745
+    },
+    "smog": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 10.639,
+      "sd_a": 2.2325,
+      "mean_b": 10.6045,
+      "sd_b": 1.9637,
+      "cohens_d": 0.016,
+      "hedges_g": 0.016,
+      "rank_biserial": 0.014,
+      "U": 45165.5,
+      "p": 0.7701711365145121,
+      "q_fdr": 0.8726080862316712
+    },
+    "coleman_liau": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 7.4007,
+      "sd_a": 2.1779,
+      "mean_b": 7.3023,
+      "sd_b": 1.9103,
+      "cohens_d": 0.048,
+      "hedges_g": 0.048,
+      "rank_biserial": 0.02,
+      "U": 45462.0,
+      "p": 0.6651521528847875,
+      "q_fdr": 0.8156032350849178
+    },
+    "ari": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 8.1506,
+      "sd_a": 7.1486,
+      "mean_b": 7.0334,
+      "sd_b": 3.8255,
+      "cohens_d": 0.195,
+      "hedges_g": 0.195,
+      "rank_biserial": 0.136,
+      "U": 50613.5,
+      "p": 0.00400752132182885,
+      "q_fdr": 0.025664981298504436
+    },
+    "type_token_ratio": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.6324,
+      "sd_a": 0.1228,
+      "mean_b": 0.6619,
+      "sd_b": 0.0848,
+      "cohens_d": -0.28,
+      "hedges_g": -0.28,
+      "rank_biserial": -0.176,
+      "U": 36705.0,
+      "p": 0.00019685674190652726,
+      "q_fdr": 0.001843294946942937
+    },
+    "mattr_50": {
+      "n_a": 265,
+      "n_b": 300,
+      "mean_a": 0.8104,
+      "sd_a": 0.0398,
+      "mean_b": 0.8197,
+      "sd_b": 0.039,
+      "cohens_d": -0.235,
+      "hedges_g": -0.234,
+      "rank_biserial": -0.133,
+      "U": 34466.5,
+      "p": 0.006362563891188833,
+      "q_fdr": 0.03640800448846943
+    },
+    "mtld": {
+      "n_a": 265,
+      "n_b": 300,
+      "mean_a": 89.7943,
+      "sd_a": 25.9914,
+      "mean_b": 93.6693,
+      "sd_b": 24.6613,
+      "cohens_d": -0.153,
+      "hedges_g": -0.153,
+      "rank_biserial": -0.105,
+      "U": 35576.5,
+      "p": 0.031141557032020956,
+      "q_fdr": 0.12244728241777574
+    },
+    "hdd_42": {
+      "n_a": 265,
+      "n_b": 300,
+      "mean_a": 0.8378,
+      "sd_a": 0.0333,
+      "mean_b": 0.8432,
+      "sd_b": 0.0301,
+      "cohens_d": -0.173,
+      "hedges_g": -0.173,
+      "rank_biserial": -0.108,
+      "U": 35456.0,
+      "p": 0.02658945676243822,
+      "q_fdr": 0.1141130852721307
+    },
+    "word_entropy": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 6.2278,
+      "sd_a": 0.8267,
+      "mean_b": 6.2519,
+      "sd_b": 0.4774,
+      "cohens_d": -0.036,
+      "hedges_g": -0.036,
+      "rank_biserial": 0.038,
+      "U": 46244.0,
+      "p": 0.42144060532072586,
+      "q_fdr": 0.6383585639416877
+    },
+    "norm_entropy": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.9479,
+      "sd_a": 0.0239,
+      "mean_b": 0.9541,
+      "sd_b": 0.0169,
+      "cohens_d": -0.302,
+      "hedges_g": -0.301,
+      "rank_biserial": -0.151,
+      "U": 37831.5,
+      "p": 0.0014305246678794062,
+      "q_fdr": 0.012278670065964904
+    },
+    "compression_ratio": {
+      "n_a": 277,
+      "n_b": 300,
+      "mean_a": 0.5105,
+      "sd_a": 0.0548,
+      "mean_b": 0.5252,
+      "sd_b": 0.0399,
+      "cohens_d": -0.308,
+      "hedges_g": -0.308,
+      "rank_biserial": -0.222,
+      "U": 32314.5,
+      "p": 3.9076883615147575e-06,
+      "q_fdr": 8.0498380247204e-05
+    },
+    "repeated_bigram_prop": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.0625,
+      "sd_a": 0.039,
+      "mean_b": 0.0499,
+      "sd_b": 0.0331,
+      "cohens_d": 0.348,
+      "hedges_g": 0.347,
+      "rank_biserial": 0.197,
+      "U": 53326.0,
+      "p": 3.108817274026054e-05,
+      "q_fdr": 0.0003584235773097584
+    },
+    "rate_exclamations": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 1.7745,
+      "sd_a": 5.7904,
+      "mean_b": 2.8203,
+      "sd_b": 7.1606,
+      "cohens_d": -0.161,
+      "hedges_g": -0.16,
+      "rank_biserial": -0.064,
+      "U": 41684.5,
+      "p": 0.04585321270768677,
+      "q_fdr": 0.13948677408955842
+    },
+    "rate_questions": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 13.5071,
+      "sd_a": 17.7683,
+      "mean_b": 12.615,
+      "sd_b": 12.2066,
+      "cohens_d": 0.059,
+      "hedges_g": 0.059,
+      "rank_biserial": -0.067,
+      "U": 41545.0,
+      "p": 0.1506950162791346,
+      "q_fdr": 0.3131285362154745
+    },
+    "rate_ellipses": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 1.3818,
+      "sd_a": 5.3431,
+      "mean_b": 1.6788,
+      "sd_b": 4.9455,
+      "cohens_d": -0.058,
+      "hedges_g": -0.058,
+      "rank_biserial": -0.022,
+      "U": 43551.5,
+      "p": 0.4465269190965427,
+      "q_fdr": 0.6387815648186652
+    },
+    "rate_allcaps": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 4.3972,
+      "sd_a": 12.5306,
+      "mean_b": 7.8538,
+      "sd_b": 11.8932,
+      "cohens_d": -0.283,
+      "hedges_g": -0.283,
+      "rank_biserial": -0.236,
+      "U": 34055.5,
+      "p": 3.363999999806317e-08,
+      "q_fdr": 8.662299999501266e-07
+    },
+    "rate_emoji": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 1.2585,
+      "sd_a": 4.6209,
+      "mean_b": 0.7848,
+      "sd_b": 3.6075,
+      "cohens_d": 0.114,
+      "hedges_g": 0.114,
+      "rank_biserial": 0.044,
+      "U": 46506.0,
+      "p": 0.06866358220938926,
+      "q_fdr": 0.19114456669100255
+    },
+    "rate_articles": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 45.5563,
+      "sd_a": 23.216,
+      "mean_b": 43.1834,
+      "sd_b": 19.0789,
+      "cohens_d": 0.112,
+      "hedges_g": 0.112,
+      "rank_biserial": 0.043,
+      "U": 46482.5,
+      "p": 0.3590785245761379,
+      "q_fdr": 0.5870648893863842
+    },
+    "rate_prepositions": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 109.9034,
+      "sd_a": 31.313,
+      "mean_b": 116.5039,
+      "sd_b": 29.6639,
+      "cohens_d": -0.216,
+      "hedges_g": -0.216,
+      "rank_biserial": -0.115,
+      "U": 39406.5,
+      "p": 0.01464726616233351,
+      "q_fdr": 0.06857583703274325
+    },
+    "rate_aux_verbs": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 80.5566,
+      "sd_a": 30.1122,
+      "mean_b": 78.9594,
+      "sd_b": 26.1189,
+      "cohens_d": 0.057,
+      "hedges_g": 0.057,
+      "rank_biserial": 0.044,
+      "U": 46489.0,
+      "p": 0.35746839845268186,
+      "q_fdr": 0.5870648893863842
+    },
+    "rate_common_adverbs": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 46.2102,
+      "sd_a": 25.6778,
+      "mean_b": 46.048,
+      "sd_b": 22.416,
+      "cohens_d": 0.007,
+      "hedges_g": 0.007,
+      "rank_biserial": 0.0,
+      "U": 44562.0,
+      "p": 0.9954560207910861,
+      "q_fdr": 1.0
+    },
+    "rate_conjunctions": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 76.3357,
+      "sd_a": 25.5366,
+      "mean_b": 72.7963,
+      "sd_b": 21.4961,
+      "cohens_d": 0.15,
+      "hedges_g": 0.15,
+      "rank_biserial": 0.1,
+      "U": 49012.5,
+      "p": 0.034192429455786655,
+      "q_fdr": 0.12251773096019378
+    },
+    "rate_impersonal_pronouns": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 60.6275,
+      "sd_a": 29.0824,
+      "mean_b": 60.1703,
+      "sd_b": 25.2224,
+      "cohens_d": 0.017,
+      "hedges_g": 0.017,
+      "rank_biserial": -0.0,
+      "U": 44542.5,
+      "p": 0.9971600924949604,
+      "q_fdr": 1.0
+    },
+    "rate_intensifiers": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 13.6103,
+      "sd_a": 13.131,
+      "mean_b": 11.5131,
+      "sd_b": 10.156,
+      "cohens_d": 0.179,
+      "hedges_g": 0.179,
+      "rank_biserial": 0.066,
+      "U": 47493.0,
+      "p": 0.1586744228329671,
+      "q_fdr": 0.3131285362154745
+    },
+    "analytic_thinking": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 6.9086,
+      "sd_a": 8.3732,
+      "mean_b": 7.9285,
+      "sd_b": 7.867,
+      "cohens_d": -0.126,
+      "hedges_g": -0.125,
+      "rank_biserial": -0.116,
+      "U": 39370.0,
+      "p": 0.012838620956893846,
+      "q_fdr": 0.06297037897905076
+    },
+    "i_we_ratio": {
+      "n_a": 292,
+      "n_b": 300,
+      "mean_a": 0.9494,
+      "sd_a": 0.1498,
+      "mean_b": 0.9765,
+      "sd_b": 0.1039,
+      "cohens_d": -0.211,
+      "hedges_g": -0.211,
+      "rank_biserial": -0.141,
+      "U": 37605.5,
+      "p": 1.9755898286675275e-05,
+      "q_fdr": 0.00033914292058792557
+    },
+    "self_other_ratio": {
+      "n_a": 296,
+      "n_b": 300,
+      "mean_a": 0.7727,
+      "sd_a": 0.2259,
+      "mean_b": 0.8361,
+      "sd_b": 0.1985,
+      "cohens_d": -0.298,
+      "hedges_g": -0.298,
+      "rank_biserial": -0.197,
+      "U": 35652.5,
+      "p": 2.8405716399876833e-05,
+      "q_fdr": 0.0003584235773097584
+    },
+    "sentence_initial_i": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.3258,
+      "sd_a": 0.2139,
+      "mean_b": 0.3127,
+      "sd_b": 0.1827,
+      "cohens_d": 0.066,
+      "hedges_g": 0.066,
+      "rank_biserial": 0.043,
+      "U": 46449.5,
+      "p": 0.3664797521511771,
+      "q_fdr": 0.5898033511183006
+    },
+    "cohesion_adjacent_overlap": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.0383,
+      "sd_a": 0.0452,
+      "mean_b": 0.0319,
+      "sd_b": 0.0302,
+      "cohens_d": 0.166,
+      "hedges_g": 0.166,
+      "rank_biserial": 0.015,
+      "U": 45234.5,
+      "p": 0.7450993348481343,
+      "q_fdr": 0.8726080862316712
+    },
+    "rate_connective_causal": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 4.6512,
+      "sd_a": 6.3661,
+      "mean_b": 3.4681,
+      "sd_b": 5.3577,
+      "cohens_d": 0.201,
+      "hedges_g": 0.201,
+      "rank_biserial": 0.111,
+      "U": 49515.5,
+      "p": 0.009741901407844027,
+      "q_fdr": 0.05017079225039674
+    },
+    "rate_connective_adversative": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 11.0612,
+      "sd_a": 8.6755,
+      "mean_b": 11.7293,
+      "sd_b": 9.3593,
+      "cohens_d": -0.074,
+      "hedges_g": -0.074,
+      "rank_biserial": -0.032,
+      "U": 43105.5,
+      "p": 0.49055244319347996,
+      "q_fdr": 0.6827959682287627
+    },
+    "rate_connective_temporal": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 9.9614,
+      "sd_a": 11.1885,
+      "mean_b": 10.3462,
+      "sd_b": 9.9041,
+      "cohens_d": -0.036,
+      "hedges_g": -0.036,
+      "rank_biserial": -0.058,
+      "U": 41951.0,
+      "p": 0.21116006432230425,
+      "q_fdr": 0.38156994079293577
+    },
+    "rate_connective_additive": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 2.8831,
+      "sd_a": 5.5125,
+      "mean_b": 2.4644,
+      "sd_b": 4.1176,
+      "cohens_d": 0.086,
+      "hedges_g": 0.086,
+      "rank_biserial": 0.021,
+      "U": 45473.5,
+      "p": 0.6058075040465204,
+      "q_fdr": 0.7703478137875507
+    },
+    "rate_absolutist": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 12.2877,
+      "sd_a": 12.5098,
+      "mean_b": 13.654,
+      "sd_b": 12.3667,
+      "cohens_d": -0.11,
+      "hedges_g": -0.11,
+      "rank_biserial": -0.075,
+      "U": 41191.0,
+      "p": 0.10830123376545452,
+      "q_fdr": 0.2655958828057575
+    },
+    "rate_pronoun_1st_singular": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 94.3755,
+      "sd_a": 41.4423,
+      "mean_b": 93.7472,
+      "sd_b": 34.3093,
+      "cohens_d": 0.017,
+      "hedges_g": 0.017,
+      "rank_biserial": 0.037,
+      "U": 46179.5,
+      "p": 0.4393344673044021,
+      "q_fdr": 0.6387815648186652
+    },
+    "rate_pronoun_1st_plural": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 3.1275,
+      "sd_a": 7.7305,
+      "mean_b": 1.4543,
+      "sd_b": 5.3546,
+      "cohens_d": 0.252,
+      "hedges_g": 0.252,
+      "rank_biserial": 0.137,
+      "U": 50650.5,
+      "p": 3.131856500764879e-05,
+      "q_fdr": 0.0003584235773097584
+    },
+    "rate_pronoun_2nd": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 9.3798,
+      "sd_a": 16.8957,
+      "mean_b": 10.1309,
+      "sd_b": 17.3655,
+      "cohens_d": -0.044,
+      "hedges_g": -0.044,
+      "rank_biserial": -0.034,
+      "U": 43046.0,
+      "p": 0.44624990352650507,
+      "q_fdr": 0.6387815648186652
+    },
+    "rate_pronoun_3rd": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 16.3905,
+      "sd_a": 21.1697,
+      "mean_b": 7.9654,
+      "sd_b": 13.5135,
+      "cohens_d": 0.475,
+      "hedges_g": 0.474,
+      "rank_biserial": 0.259,
+      "U": 56095.0,
+      "p": 1.1582794122873381e-08,
+      "q_fdr": 3.976759315519861e-07
+    },
+    "rate_negative_emotion": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 9.7516,
+      "sd_a": 12.1663,
+      "mean_b": 7.8203,
+      "sd_b": 10.995,
+      "cohens_d": 0.167,
+      "hedges_g": 0.166,
+      "rank_biserial": 0.102,
+      "U": 49083.5,
+      "p": 0.024762859029235095,
+      "q_fdr": 0.11089454260918326
+    },
+    "rate_positive_emotion": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 8.1534,
+      "sd_a": 11.2141,
+      "mean_b": 8.1654,
+      "sd_b": 9.6501,
+      "cohens_d": -0.001,
+      "hedges_g": -0.001,
+      "rank_biserial": -0.036,
+      "U": 42930.5,
+      "p": 0.42807706442972776,
+      "q_fdr": 0.6387815648186652
+    },
+    "rate_anxiety_words": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 4.0855,
+      "sd_a": 7.5665,
+      "mean_b": 3.8392,
+      "sd_b": 7.4429,
+      "cohens_d": 0.033,
+      "hedges_g": 0.033,
+      "rank_biserial": 0.038,
+      "U": 46225.0,
+      "p": 0.35744974679361646,
+      "q_fdr": 0.5870648893863842
+    },
+    "rate_anger_words": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 2.6688,
+      "sd_a": 6.1069,
+      "mean_b": 1.5055,
+      "sd_b": 4.4127,
+      "cohens_d": 0.219,
+      "hedges_g": 0.218,
+      "rank_biserial": 0.103,
+      "U": 49160.0,
+      "p": 0.0030556938485327033,
+      "q_fdr": 0.020982431093257894
+    },
+    "rate_sadness_words": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 2.5982,
+      "sd_a": 5.5841,
+      "mean_b": 2.7959,
+      "sd_b": 5.9356,
+      "cohens_d": -0.034,
+      "hedges_g": -0.034,
+      "rank_biserial": 0.02,
+      "U": 45458.5,
+      "p": 0.6006680848336255,
+      "q_fdr": 0.7703478137875507
+    },
+    "rate_cognitive_process": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 27.1485,
+      "sd_a": 19.216,
+      "mean_b": 21.2401,
+      "sd_b": 15.5533,
+      "cohens_d": 0.338,
+      "hedges_g": 0.338,
+      "rank_biserial": 0.19,
+      "U": 53013.0,
+      "p": 5.852597681402932e-05,
+      "q_fdr": 0.000602817561184502
+    },
+    "rate_tentative": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 6.314,
+      "sd_a": 7.964,
+      "mean_b": 6.2524,
+      "sd_b": 7.6324,
+      "cohens_d": 0.008,
+      "hedges_g": 0.008,
+      "rank_biserial": 0.004,
+      "U": 44737.0,
+      "p": 0.9256932213106464,
+      "q_fdr": 0.9829525958247071
+    },
+    "rate_certainty": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 12.5946,
+      "sd_a": 12.3438,
+      "mean_b": 13.4557,
+      "sd_b": 12.1651,
+      "cohens_d": -0.07,
+      "hedges_g": -0.07,
+      "rank_biserial": -0.047,
+      "U": 42435.0,
+      "p": 0.3120215800271892,
+      "q_fdr": 0.5384514838555303
+    },
+    "rate_negations": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 22.8541,
+      "sd_a": 16.5476,
+      "mean_b": 20.8889,
+      "sd_b": 13.8215,
+      "cohens_d": 0.129,
+      "hedges_g": 0.129,
+      "rank_biserial": 0.065,
+      "U": 47438.0,
+      "p": 0.16999524043019873,
+      "q_fdr": 0.32086259627983643
+    },
+    "rate_social": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 24.7616,
+      "sd_a": 22.611,
+      "mean_b": 12.715,
+      "sd_b": 14.7532,
+      "cohens_d": 0.632,
+      "hedges_g": 0.631,
+      "rank_biserial": 0.359,
+      "U": 60528.0,
+      "p": 2.1329423027959893e-14,
+      "q_fdr": 1.0984652859399345e-12
+    },
+    "rate_body_health": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 8.7721,
+      "sd_a": 13.4281,
+      "mean_b": 19.4329,
+      "sd_b": 21.1678,
+      "cohens_d": -0.601,
+      "hedges_g": -0.6,
+      "rank_biserial": -0.359,
+      "U": 28562.5,
+      "p": 1.0608051343051668e-14,
+      "q_fdr": 1.0926292883343219e-12
+    },
+    "rate_death": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.4469,
+      "sd_a": 2.7417,
+      "mean_b": 0.246,
+      "sd_b": 1.5811,
+      "cohens_d": 0.09,
+      "hedges_g": 0.09,
+      "rank_biserial": 0.036,
+      "U": 46176.0,
+      "p": 0.032097831313397523,
+      "q_fdr": 0.12244728241777574
+    },
+    "rate_focus_past": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 13.4963,
+      "sd_a": 16.3274,
+      "mean_b": 14.7353,
+      "sd_b": 15.5406,
+      "cohens_d": -0.078,
+      "hedges_g": -0.078,
+      "rank_biserial": -0.064,
+      "U": 41708.0,
+      "p": 0.17133439607175732,
+      "q_fdr": 0.32086259627983643
+    },
+    "rate_focus_present": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 21.8051,
+      "sd_a": 16.7986,
+      "mean_b": 21.9709,
+      "sd_b": 16.0467,
+      "cohens_d": -0.01,
+      "hedges_g": -0.01,
+      "rank_biserial": -0.013,
+      "U": 43950.5,
+      "p": 0.7758226197852579,
+      "q_fdr": 0.8726080862316712
+    },
+    "rate_focus_future": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 3.5743,
+      "sd_a": 6.6551,
+      "mean_b": 4.4518,
+      "sd_b": 7.5371,
+      "cohens_d": -0.123,
+      "hedges_g": -0.123,
+      "rank_biserial": -0.06,
+      "U": 41882.0,
+      "p": 0.157831707577437,
+      "q_fdr": 0.3131285362154745
+    },
+    "rate_swear": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.5742,
+      "sd_a": 1.7552,
+      "mean_b": 0.476,
+      "sd_b": 1.7896,
+      "cohens_d": 0.055,
+      "hedges_g": 0.055,
+      "rank_biserial": 0.042,
+      "U": 46409.0,
+      "p": 0.09326064763291156,
+      "q_fdr": 0.24014616765474725
+    },
+    "rate_dx_anhedonia": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.0439,
+      "sd_a": 0.575,
+      "mean_b": 0.2165,
+      "sd_b": 1.6129,
+      "cohens_d": -0.142,
+      "hedges_g": -0.142,
+      "rank_biserial": -0.017,
+      "U": 43806.0,
+      "p": 0.12959171267365094,
+      "q_fdr": 0.3067402814506212
+    },
+    "rate_dx_hopelessness": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.4299,
+      "sd_a": 2.9035,
+      "mean_b": 0.2639,
+      "sd_b": 1.6526,
+      "cohens_d": 0.07,
+      "hedges_g": 0.07,
+      "rank_biserial": 0.014,
+      "U": 45152.5,
+      "p": 0.4008134636069147,
+      "q_fdr": 0.6351351807924956
+    },
+    "rate_dx_worthlessness_guilt": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.4105,
+      "sd_a": 2.1767,
+      "mean_b": 0.2617,
+      "sd_b": 1.3601,
+      "cohens_d": 0.082,
+      "hedges_g": 0.082,
+      "rank_biserial": 0.033,
+      "U": 46007.5,
+      "p": 0.10213219968343819,
+      "q_fdr": 0.2565760138388813
+    },
+    "rate_dx_fatigue_energy": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 1.0621,
+      "sd_a": 3.5782,
+      "mean_b": 0.8397,
+      "sd_b": 3.0455,
+      "cohens_d": 0.067,
+      "hedges_g": 0.067,
+      "rank_biserial": 0.012,
+      "U": 45078.0,
+      "p": 0.6596881213020879,
+      "q_fdr": 0.8156032350849178
+    },
+    "rate_dx_sleep_disturbance": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.4284,
+      "sd_a": 2.9118,
+      "mean_b": 0.4435,
+      "sd_b": 3.8795,
+      "cohens_d": -0.004,
+      "hedges_g": -0.004,
+      "rank_biserial": 0.01,
+      "U": 45003.5,
+      "p": 0.5000960106472868,
+      "q_fdr": 0.6867985212889406
+    },
+    "rate_dx_appetite_eating": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.05,
+      "sd_a": 0.6099,
+      "mean_b": 0.0492,
+      "sd_b": 0.4358,
+      "cohens_d": 0.001,
+      "hedges_g": 0.001,
+      "rank_biserial": -0.003,
+      "U": 44406.0,
+      "p": 0.7139807444353254,
+      "q_fdr": 0.8651766667863355
+    },
+    "rate_dx_concentration": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.038,
+      "sd_a": 0.3914,
+      "mean_b": 0.4236,
+      "sd_b": 2.0541,
+      "cohens_d": -0.26,
+      "hedges_g": -0.26,
+      "rank_biserial": -0.044,
+      "U": 42608.0,
+      "p": 0.0024396275879638783,
+      "q_fdr": 0.019329357043098423
+    },
+    "rate_dx_psychomotor_restless": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.0693,
+      "sd_a": 0.679,
+      "mean_b": 0.2214,
+      "sd_b": 1.3414,
+      "cohens_d": -0.143,
+      "hedges_g": -0.143,
+      "rank_biserial": -0.017,
+      "U": 43803.5,
+      "p": 0.16112439242155485,
+      "q_fdr": 0.3131285362154745
+    },
+    "rate_dx_irritability": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.0263,
+      "sd_a": 0.4058,
+      "mean_b": 0.0942,
+      "sd_b": 0.9812,
+      "cohens_d": -0.09,
+      "hedges_g": -0.09,
+      "rank_biserial": -0.007,
+      "U": 44254.0,
+      "p": 0.4161763136715959,
+      "q_fdr": 0.6383585639416877
+    },
+    "rate_dx_panic_somatic": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.2416,
+      "sd_a": 1.6889,
+      "mean_b": 0.1519,
+      "sd_b": 1.0979,
+      "cohens_d": 0.063,
+      "hedges_g": 0.063,
+      "rank_biserial": 0.004,
+      "U": 44712.0,
+      "p": 0.8004065445544539,
+      "q_fdr": 0.8864717643990189
+    },
+    "rate_dx_worry_rumination": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.2714,
+      "sd_a": 1.3023,
+      "mean_b": 0.3244,
+      "sd_b": 1.5307,
+      "cohens_d": -0.037,
+      "hedges_g": -0.037,
+      "rank_biserial": 0.006,
+      "U": 44822.0,
+      "p": 0.7479100324121266,
+      "q_fdr": 0.8726080862316712
+    },
+    "rate_dx_emptiness": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.0786,
+      "sd_a": 0.5706,
+      "mean_b": 0.221,
+      "sd_b": 1.5162,
+      "cohens_d": -0.124,
+      "hedges_g": -0.124,
+      "rank_biserial": -0.004,
+      "U": 44390.0,
+      "p": 0.7794169313913956,
+      "q_fdr": 0.8726080862316712
+    },
+    "rate_dx_identity_disturbance": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.0224,
+      "sd_a": 0.2853,
+      "mean_b": 0.0606,
+      "sd_b": 0.6954,
+      "cohens_d": -0.072,
+      "hedges_g": -0.072,
+      "rank_biserial": -0.003,
+      "U": 44403.5,
+      "p": 0.6596079037919014,
+      "q_fdr": 0.8156032350849178
+    },
+    "rate_dx_abandonment": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.1715,
+      "sd_a": 1.0405,
+      "mean_b": 0.1077,
+      "sd_b": 1.0785,
+      "cohens_d": 0.06,
+      "hedges_g": 0.06,
+      "rank_biserial": 0.023,
+      "U": 45596.0,
+      "p": 0.06709813124961948,
+      "q_fdr": 0.19114456669100255
+    },
+    "rate_dx_dissociation": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.1115,
+      "sd_a": 1.1083,
+      "mean_b": 0.096,
+      "sd_b": 0.9371,
+      "cohens_d": 0.015,
+      "hedges_g": 0.015,
+      "rank_biserial": 0.003,
+      "U": 44704.0,
+      "p": 0.729143578065354,
+      "q_fdr": 0.8726080862316712
+    },
+    "rate_dx_emotional_dysregulation": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.6243,
+      "sd_a": 4.6038,
+      "mean_b": 0.1766,
+      "sd_b": 1.1201,
+      "cohens_d": 0.134,
+      "hedges_g": 0.134,
+      "rank_biserial": 0.037,
+      "U": 46198.5,
+      "p": 0.035715429697328466,
+      "q_fdr": 0.12262297529416107
+    },
+    "rate_dx_impulsivity": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.0271,
+      "sd_a": 0.3169,
+      "mean_b": 0.1039,
+      "sd_b": 0.6874,
+      "cohens_d": -0.143,
+      "hedges_g": -0.143,
+      "rank_biserial": -0.013,
+      "U": 43954.0,
+      "p": 0.2032337653256811,
+      "q_fdr": 0.3738049612240206
+    },
+    "rate_dx_self_harm": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.075,
+      "sd_a": 0.7892,
+      "mean_b": 0.0141,
+      "sd_b": 0.2436,
+      "cohens_d": 0.105,
+      "hedges_g": 0.104,
+      "rank_biserial": 0.007,
+      "U": 44853.0,
+      "p": 0.3088464823967181,
+      "q_fdr": 0.5384514838555303
+    },
+    "rate_dx_suicidality": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.0568,
+      "sd_a": 0.5899,
+      "mean_b": 0.0,
+      "sd_b": 0.0,
+      "cohens_d": 0.137,
+      "hedges_g": 0.136,
+      "rank_biserial": 0.01,
+      "U": 45000.0,
+      "p": 0.08121173971544741,
+      "q_fdr": 0.22012655764976535
+    },
+    "rate_dx_burdensomeness": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.124,
+      "sd_a": 0.9832,
+      "mean_b": 0.0134,
+      "sd_b": 0.2328,
+      "cohens_d": 0.155,
+      "hedges_g": 0.155,
+      "rank_biserial": 0.02,
+      "U": 45452.0,
+      "p": 0.031607426103725626,
+      "q_fdr": 0.12244728241777574
+    },
+    "rate_dx_thwarted_belonging": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.2015,
+      "sd_a": 1.0466,
+      "mean_b": 0.0933,
+      "sd_b": 0.6246,
+      "cohens_d": 0.126,
+      "hedges_g": 0.126,
+      "rank_biserial": 0.033,
+      "U": 46034.0,
+      "p": 0.03850891587615305,
+      "q_fdr": 0.12794897855625045
+    },
+    "rate_dx_trauma_ptsd": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.5283,
+      "sd_a": 3.1142,
+      "mean_b": 0.1232,
+      "sd_b": 0.8788,
+      "cohens_d": 0.177,
+      "hedges_g": 0.177,
+      "rank_biserial": 0.054,
+      "U": 46946.0,
+      "p": 0.0026671681846723336,
+      "q_fdr": 0.01962273735866074
+    },
+    "rate_dx_paranoia_persecution": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.0944,
+      "sd_a": 0.8036,
+      "mean_b": 0.0357,
+      "sd_b": 0.4445,
+      "cohens_d": 0.091,
+      "hedges_g": 0.09,
+      "rank_biserial": 0.013,
+      "U": 45151.0,
+      "p": 0.1521154007946362,
+      "q_fdr": 0.3131285362154745
+    },
+    "rate_dx_obsessions_compulsions": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.0849,
+      "sd_a": 0.7024,
+      "mean_b": 0.2162,
+      "sd_b": 1.5494,
+      "cohens_d": -0.109,
+      "hedges_g": -0.109,
+      "rank_biserial": -0.003,
+      "U": 44397.5,
+      "p": 0.7746737042053826,
+      "q_fdr": 0.8726080862316712
+    },
+    "rate_dx_mania_activation": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.0,
+      "sd_a": 0.0,
+      "mean_b": 0.0827,
+      "sd_b": 0.8429,
+      "cohens_d": -0.138,
+      "hedges_g": -0.138,
+      "rank_biserial": -0.013,
+      "U": 43956.0,
+      "p": 0.0460441778548057,
+      "q_fdr": 0.13948677408955842
+    },
+    "rate_dx_substance_use": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.2123,
+      "sd_a": 2.0946,
+      "mean_b": 0.7482,
+      "sd_b": 4.4502,
+      "cohens_d": -0.154,
+      "hedges_g": -0.154,
+      "rank_biserial": -0.024,
+      "U": 43494.0,
+      "p": 0.13284983959598962,
+      "q_fdr": 0.3067402814506212
+    },
+    "distortion_catastrophizing": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.0032,
+      "sd_a": 0.0557,
+      "mean_b": 0.047,
+      "sd_b": 0.8132,
+      "cohens_d": -0.076,
+      "hedges_g": -0.076,
+      "rank_biserial": 0.0,
+      "U": 44551.0,
+      "p": 0.9962166317448029,
+      "q_fdr": 1.0
+    },
+    "distortion_dichotomous_reasoning": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.5105,
+      "sd_a": 2.2128,
+      "mean_b": 0.4824,
+      "sd_b": 1.8708,
+      "cohens_d": 0.014,
+      "hedges_g": 0.014,
+      "rank_biserial": 0.015,
+      "U": 45229.5,
+      "p": 0.5133410048740707,
+      "q_fdr": 0.6957121513424905
+    },
+    "distortion_disqualifying_positive": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.0131,
+      "sd_a": 0.174,
+      "mean_b": 0.0215,
+      "sd_b": 0.3725,
+      "cohens_d": -0.029,
+      "hedges_g": -0.029,
+      "rank_biserial": 0.003,
+      "U": 44700.5,
+      "p": 0.5597787594965367,
+      "q_fdr": 0.7391950285659394
+    },
+    "distortion_emotional_reasoning": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.0637,
+      "sd_a": 0.8157,
+      "mean_b": 0.0474,
+      "sd_b": 0.5809,
+      "cohens_d": 0.023,
+      "hedges_g": 0.023,
+      "rank_biserial": 0.007,
+      "U": 44851.0,
+      "p": 0.40834637710549193,
+      "q_fdr": 0.6372678309373586
+    },
+    "distortion_fortune_telling": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.0333,
+      "sd_a": 0.3464,
+      "mean_b": 0.0265,
+      "sd_b": 0.4582,
+      "cohens_d": 0.017,
+      "hedges_g": 0.017,
+      "rank_biserial": 0.007,
+      "U": 44850.0,
+      "p": 0.31366105855661963,
+      "q_fdr": 0.5384514838555303
+    },
+    "distortion_labeling": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.0118,
+      "sd_a": 0.2029,
+      "mean_b": 0.0449,
+      "sd_b": 0.6448,
+      "cohens_d": -0.069,
+      "hedges_g": -0.069,
+      "rank_biserial": -0.003,
+      "U": 44403.0,
+      "p": 0.5689435609625153,
+      "q_fdr": 0.7417871744194819
+    },
+    "distortion_magnification": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.0708,
+      "sd_a": 0.5872,
+      "mean_b": 0.0991,
+      "sd_b": 0.9345,
+      "cohens_d": -0.036,
+      "hedges_g": -0.036,
+      "rank_biserial": 0.0,
+      "U": 44555.0,
+      "p": 0.991483194723135,
+      "q_fdr": 1.0
+    },
+    "distortion_mental_filtering": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.0,
+      "sd_a": 0.0,
+      "mean_b": 0.0,
+      "sd_b": 0.0,
+      "cohens_d": 0.0,
+      "hedges_g": 0.0,
+      "rank_biserial": 0.0,
+      "U": 44550.0,
+      "p": 1.0,
+      "q_fdr": 1.0
+    },
+    "distortion_mindreading": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.0352,
+      "sd_a": 0.4341,
+      "mean_b": 0.0688,
+      "sd_b": 0.8596,
+      "cohens_d": -0.049,
+      "hedges_g": -0.049,
+      "rank_biserial": 0.0,
+      "U": 44551.0,
+      "p": 0.9973202572208941,
+      "q_fdr": 1.0
+    },
+    "distortion_overgeneralizing": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.1844,
+      "sd_a": 1.0239,
+      "mean_b": 0.2951,
+      "sd_b": 1.6951,
+      "cohens_d": -0.079,
+      "hedges_g": -0.079,
+      "rank_biserial": 0.003,
+      "U": 44676.5,
+      "p": 0.8571197054630849,
+      "q_fdr": 0.9253153308450234
+    },
+    "distortion_personalizing": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.0429,
+      "sd_a": 0.41,
+      "mean_b": 0.0,
+      "sd_b": 0.0,
+      "cohens_d": 0.148,
+      "hedges_g": 0.148,
+      "rank_biserial": 0.013,
+      "U": 45150.0,
+      "p": 0.04389003510569282,
+      "q_fdr": 0.13948677408955842
+    },
+    "distortion_should_statements": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 0.1753,
+      "sd_a": 1.3774,
+      "mean_b": 0.1709,
+      "sd_b": 1.1337,
+      "cohens_d": 0.004,
+      "hedges_g": 0.004,
+      "rank_biserial": 0.003,
+      "U": 44699.5,
+      "p": 0.8155182090804868,
+      "q_fdr": 0.8935997397371291
+    },
+    "distortions_total": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 1.1443,
+      "sd_a": 3.3083,
+      "mean_b": 1.3035,
+      "sd_b": 3.5125,
+      "cohens_d": -0.047,
+      "hedges_g": -0.047,
+      "rank_biserial": 0.019,
+      "U": 45389.0,
+      "p": 0.5573791479809328,
+      "q_fdr": 0.7391950285659394
+    },
+    "rigidity_index": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 18.5683,
+      "sd_a": 25.119,
+      "mean_b": 20.8573,
+      "sd_b": 25.0421,
+      "cohens_d": -0.091,
+      "hedges_g": -0.091,
+      "rank_biserial": -0.067,
+      "U": 41564.0,
+      "p": 0.15545811401847734,
+      "q_fdr": 0.3131285362154745
+    },
+    "negativity_index": {
+      "n_a": 297,
+      "n_b": 300,
+      "mean_a": 1.5982,
+      "sd_a": 16.5257,
+      "mean_b": -0.3451,
+      "sd_b": 15.212,
+      "cohens_d": 0.122,
+      "hedges_g": 0.122,
+      "rank_biserial": 0.099,
+      "U": 48950.5,
+      "p": 0.03449528347422932,
+      "q_fdr": 0.12251773096019378
+    }
+  },
+  "bootstrap_ci95": {
+    "rate_pronoun_1st_singular": [
+      -5.437451414141407,
+      6.7192651178451115
+    ],
+    "rate_absolutist": [
+      -3.309118552188554,
+      0.6495928619528613
+    ],
+    "rate_negative_emotion": [
+      0.12518242424242487,
+      3.826948686868688
+    ],
+    "rate_positive_emotion": [
+      -1.7934810774410783,
+      1.6768958922558923
+    ],
+    "distortions_total": [
+      -0.6944819191919189,
+      0.38346383838383824
+    ],
+    "rate_dx_hopelessness": [
+      -0.17636579124579124,
+      0.573847845117845
+    ],
+    "rate_dx_suicidality": [
+      0.0,
+      0.13166329966329965
+    ],
+    "rate_dx_emptiness": [
+      -0.3391180134680135,
+      0.019936464646464647
+    ],
+    "rate_dx_worry_rumination": [
+      -0.2798996632996632,
+      0.18312989898989898
+    ],
+    "analytic_thinking": [
+      -2.3408043771043774,
+      0.34395387205387173
+    ],
+    "mtld": [
+      -8.002102515723266,
+      0.6640628930817627
+    ],
+    "negativity_index": [
+      -0.6098281144781144,
+      4.627088249158249
+    ]
+  },
+  "author_robustness": {
+    "rate_social": {
+      "n_authors_a": 281,
+      "n_authors_b": 290,
+      "cohens_d": 0.67,
+      "rank_biserial": 0.386,
+      "p": 9.704338333440307e-16
+    },
+    "rate_body_health": {
+      "n_authors_a": 281,
+      "n_authors_b": 290,
+      "cohens_d": -0.581,
+      "rank_biserial": -0.348,
+      "p": 2.6387395367016814e-13
+    },
+    "rate_pronoun_3rd": {
+      "n_authors_a": 281,
+      "n_authors_b": 290,
+      "cohens_d": 0.493,
+      "rank_biserial": 0.268,
+      "p": 8.885797679663607e-09
+    },
+    "repeated_bigram_prop": {
+      "n_authors_a": 281,
+      "n_authors_b": 290,
+      "cohens_d": 0.35,
+      "rank_biserial": 0.201,
+      "p": 3.189234573178125e-05
+    },
+    "rate_cognitive_process": {
+      "n_authors_a": 281,
+      "n_authors_b": 290,
+      "cohens_d": 0.329,
+      "rank_biserial": 0.185,
+      "p": 0.00013094018546316353
+    },
+    "compression_ratio": {
+      "n_authors_a": 264,
+      "n_authors_b": 290,
+      "cohens_d": -0.306,
+      "rank_biserial": -0.225,
+      "p": 4.748715187844652e-06
+    },
+    "norm_entropy": {
+      "n_authors_a": 281,
+      "n_authors_b": 290,
+      "cohens_d": -0.312,
+      "rank_biserial": -0.162,
+      "p": 0.0008403873417871726
+    },
+    "self_other_ratio": {
+      "n_authors_a": 280,
+      "n_authors_b": 290,
+      "cohens_d": -0.276,
+      "rank_biserial": -0.186,
+      "p": 0.00010757147840732629
+    },
+    "rate_allcaps": {
+      "n_authors_a": 281,
+      "n_authors_b": 290,
+      "cohens_d": -0.281,
+      "rank_biserial": -0.238,
+      "p": 5.8908135448990844e-08
+    },
+    "type_token_ratio": {
+      "n_authors_a": 281,
+      "n_authors_b": 290,
+      "cohens_d": -0.285,
+      "rank_biserial": -0.183,
+      "p": 0.00015083558769567296
+    },
+    "rate_dx_concentration": {
+      "n_authors_a": 281,
+      "n_authors_b": 290,
+      "cohens_d": -0.263,
+      "rank_biserial": -0.045,
+      "p": 0.0028195274693205686
+    },
+    "rate_pronoun_1st_plural": {
+      "n_authors_a": 281,
+      "n_authors_b": 290,
+      "cohens_d": 0.259,
+      "rank_biserial": 0.148,
+      "p": 1.3882665193995486e-05
+    },
+    "mattr_50": {
+      "n_authors_a": 253,
+      "n_authors_b": 290,
+      "cohens_d": -0.227,
+      "rank_biserial": -0.13,
+      "p": 0.009018089058565956
+    },
+    "rate_anger_words": {
+      "n_authors_a": 281,
+      "n_authors_b": 290,
+      "cohens_d": 0.218,
+      "rank_biserial": 0.109,
+      "p": 0.0026531812966074505
+    },
+    "i_we_ratio": {
+      "n_authors_a": 278,
+      "n_authors_b": 290,
+      "cohens_d": -0.21,
+      "rank_biserial": -0.151,
+      "p": 1.031631711914931e-05
+    }
+  },
+  "distinctive_vocabulary": {
+    "Unigrams": {
+      "top_a": [
+        [
+          "autism",
+          7.8,
+          26.38,
+          1.64
+        ],
+        [
+          "autistic",
+          7.21,
+          27.3,
+          0.82
+        ],
+        [
+          "she",
+          7.08,
+          29.13,
+          8.8
+        ],
+        [
+          "her",
+          6.86,
+          23.18,
+          5.52
+        ],
+        [
+          "he",
+          6.65,
+          28.21,
+          9.41
+        ],
+        [
+          "people",
+          5.97,
+          45.6,
+          23.73
+        ],
+        [
+          "we",
+          5.64,
+          22.42,
+          8.18
+        ],
+        [
+          "him",
+          5.41,
+          14.79,
+          3.68
+        ],
+        [
+          "who",
+          4.74,
+          22.57,
+          10.43
+        ],
+        [
+          "de",
+          4.69,
+          9.0,
+          1.02
+        ],
+        [
+          "mom",
+          4.66,
+          9.0,
+          1.23
+        ],
+        [
+          "me",
+          4.64,
+          121.08,
+          92.26
+        ],
+        [
+          "friends",
+          4.57,
+          14.64,
+          5.32
+        ],
+        [
+          "because",
+          4.5,
+          46.97,
+          29.87
+        ],
+        [
+          "know",
+          4.39,
+          38.58,
+          23.52
+        ],
+        [
+          "his",
+          4.36,
+          11.89,
+          3.89
+        ],
+        [
+          "they",
+          4.32,
+          37.51,
+          22.91
+        ],
+        [
+          "talk",
+          4.3,
+          13.27,
+          4.91
+        ],
+        [
+          "person",
+          4.13,
+          13.42,
+          5.32
+        ],
+        [
+          "them",
+          4.1,
+          29.13,
+          16.98
+        ],
+        [
+          "social",
+          4.01,
+          11.59,
+          4.3
+        ],
+        [
+          "he's",
+          3.92,
+          6.71,
+          0.41
+        ],
+        [
+          "friend",
+          3.92,
+          7.62,
+          1.84
+        ],
+        [
+          "sensory",
+          3.73,
+          7.17,
+          1.84
+        ],
+        [
+          "told",
+          3.72,
+          11.74,
+          4.91
+        ]
+      ],
+      "top_b": [
+        [
+          "adhd",
+          -12.85,
+          9.61,
+          57.48
+        ],
+        [
+          "meds",
+          -7.87,
+          1.68,
+          20.25
+        ],
+        [
+          "medication",
+          -7.27,
+          0.76,
+          20.25
+        ],
+        [
+          "taking",
+          -6.55,
+          2.74,
+          15.34
+        ],
+        [
+          "take",
+          -6.43,
+          5.64,
+          19.64
+        ],
+        [
+          "work",
+          -6.19,
+          18.3,
+          37.84
+        ],
+        [
+          "day",
+          -5.88,
+          12.66,
+          28.64
+        ],
+        [
+          "focus",
+          -5.21,
+          1.37,
+          9.21
+        ],
+        [
+          "tired",
+          -4.76,
+          2.13,
+          9.21
+        ],
+        [
+          "morning",
+          -4.47,
+          0.76,
+          6.55
+        ],
+        [
+          "try",
+          -4.31,
+          7.47,
+          16.36
+        ],
+        [
+          "effects",
+          -4.3,
+          0.3,
+          6.75
+        ],
+        [
+          "tasks",
+          -4.29,
+          2.29,
+          8.39
+        ],
+        [
+          "first",
+          -4.25,
+          7.01,
+          15.55
+        ],
+        [
+          "starting",
+          -4.04,
+          1.98,
+          7.36
+        ],
+        [
+          "on",
+          -4.02,
+          53.52,
+          72.41
+        ],
+        [
+          "prescribed",
+          -3.93,
+          0.3,
+          5.32
+        ],
+        [
+          "done",
+          -3.92,
+          3.81,
+          10.02
+        ],
+        [
+          "reading",
+          -3.92,
+          2.13,
+          7.36
+        ],
+        [
+          "tips",
+          -3.91,
+          1.52,
+          6.34
+        ],
+        [
+          "working",
+          -3.91,
+          3.96,
+          10.23
+        ],
+        [
+          "generic",
+          -3.88,
+          0.46,
+          4.91
+        ],
+        [
+          "helped",
+          -3.83,
+          1.37,
+          5.93
+        ],
+        [
+          "do",
+          -3.82,
+          52.46,
+          70.16
+        ],
+        [
+          "mg",
+          -3.78,
+          0.0,
+          20.46
+        ]
+      ]
+    },
+    "Bigrams": {
+      "top_a": [
+        [
+          "my mom",
+          4.42,
+          8.27,
+          1.23
+        ],
+        [
+          "to me",
+          3.95,
+          11.8,
+          4.53
+        ],
+        [
+          "me and",
+          3.83,
+          11.18,
+          4.32
+        ],
+        [
+          "at me",
+          3.39,
+          5.51,
+          1.23
+        ],
+        [
+          "talk to",
+          3.31,
+          6.28,
+          1.85
+        ],
+        [
+          "i know",
+          3.11,
+          13.17,
+          7.0
+        ],
+        [
+          "told me",
+          3.09,
+          4.9,
+          1.23
+        ],
+        [
+          "with autism",
+          3.04,
+          4.29,
+          0.21
+        ],
+        [
+          "that they",
+          2.93,
+          3.98,
+          0.82
+        ],
+        [
+          "sensory issues",
+          2.68,
+          3.52,
+          0.82
+        ],
+        [
+          "of them",
+          2.68,
+          3.52,
+          0.82
+        ],
+        [
+          "people in",
+          2.67,
+          3.22,
+          0.62
+        ],
+        [
+          "i think",
+          2.62,
+          9.04,
+          4.73
+        ],
+        [
+          "i don't",
+          2.61,
+          35.39,
+          26.55
+        ],
+        [
+          "the way",
+          2.57,
+          4.6,
+          1.65
+        ],
+        [
+          "she is",
+          2.55,
+          2.76,
+          0.41
+        ],
+        [
+          "want to",
+          2.52,
+          23.59,
+          16.67
+        ],
+        [
+          "we are",
+          2.49,
+          2.6,
+          0.21
+        ],
+        [
+          "to know",
+          2.48,
+          3.83,
+          1.23
+        ],
+        [
+          "to talk",
+          2.48,
+          4.44,
+          1.65
+        ],
+        [
+          "me because",
+          2.42,
+          2.45,
+          0.21
+        ],
+        [
+          "autistic and",
+          2.42,
+          2.45,
+          0.21
+        ],
+        [
+          "tried to",
+          2.4,
+          2.76,
+          0.62
+        ],
+        [
+          "a kid",
+          2.4,
+          2.76,
+          0.62
+        ],
+        [
+          "autism and",
+          2.38,
+          2.45,
+          0.41
+        ]
+      ],
+      "top_b": [
+        [
+          "with adhd",
+          -5.57,
+          1.69,
+          10.7
+        ],
+        [
+          "the day",
+          -4.55,
+          0.77,
+          6.79
+        ],
+        [
+          "my adhd",
+          -4.42,
+          0.61,
+          6.38
+        ],
+        [
+          "adhd and",
+          -4.31,
+          1.53,
+          7.2
+        ],
+        [
+          "do you",
+          -4.03,
+          6.59,
+          14.41
+        ],
+        [
+          "my meds",
+          -3.8,
+          0.31,
+          4.94
+        ],
+        [
+          "how do",
+          -3.7,
+          4.29,
+          10.29
+        ],
+        [
+          "to get",
+          -3.57,
+          9.04,
+          16.67
+        ],
+        [
+          "take it",
+          -3.52,
+          0.31,
+          4.12
+        ],
+        [
+          "have adhd",
+          -3.47,
+          0.61,
+          4.12
+        ],
+        [
+          "i take",
+          -3.42,
+          0.15,
+          4.73
+        ],
+        [
+          "adhd i",
+          -3.35,
+          0.31,
+          3.7
+        ],
+        [
+          "time to",
+          -3.34,
+          0.92,
+          4.32
+        ],
+        [
+          "my psychiatrist",
+          -3.24,
+          0.77,
+          3.91
+        ],
+        [
+          "try to",
+          -3.19,
+          4.29,
+          9.26
+        ],
+        [
+          "i've been",
+          -3.13,
+          7.05,
+          12.97
+        ],
+        [
+          "i took",
+          -3.13,
+          0.46,
+          3.29
+        ],
+        [
+          "my work",
+          -3.13,
+          0.46,
+          3.29
+        ],
+        [
+          "seems to",
+          -3.08,
+          0.92,
+          3.91
+        ],
+        [
+          "side effects",
+          -3.08,
+          0.15,
+          3.5
+        ],
+        [
+          "to work",
+          -3.07,
+          2.76,
+          6.79
+        ],
+        [
+          "a day",
+          -3.02,
+          1.23,
+          4.32
+        ],
+        [
+          "the morning",
+          -3.01,
+          0.15,
+          3.29
+        ],
+        [
+          "been on",
+          -3.01,
+          0.15,
+          3.29
+        ],
+        [
+          "for adhd",
+          -3.01,
+          0.46,
+          3.09
+        ]
+      ]
+    }
+  },
+  "circadian_compare": {
+    "n": 300,
+    "histogram": [
+      10,
+      13,
+      8,
+      7,
+      11,
+      9,
+      5,
+      8,
+      10,
+      2,
+      7,
+      8,
+      6,
+      14,
+      12,
+      19,
+      23,
+      22,
+      21,
+      20,
+      23,
+      21,
+      10,
+      11
+    ],
+    "night_share": 0.2633
+  },
+  "spearman_correlations": {
+    "rate_pronoun_1st_singular ~ rate_absolutist": 0.162,
+    "rate_pronoun_1st_singular ~ rate_negative_emotion": 0.362,
+    "rate_pronoun_1st_singular ~ distortions_total": 0.121,
+    "rate_pronoun_1st_singular ~ rate_dx_hopelessness": 0.054,
+    "rate_pronoun_1st_singular ~ rate_dx_worry_rumination": 0.098,
+    "rate_pronoun_1st_singular ~ rate_dx_emptiness": 0.051,
+    "rate_pronoun_1st_singular ~ rate_dx_suicidality": 0.116,
+    "rate_pronoun_1st_singular ~ analytic_thinking": -0.5,
+    "rate_absolutist ~ rate_negative_emotion": 0.242,
+    "rate_absolutist ~ distortions_total": 0.237,
+    "rate_absolutist ~ rate_dx_hopelessness": 0.149,
+    "rate_absolutist ~ rate_dx_worry_rumination": 0.113,
+    "rate_absolutist ~ rate_dx_emptiness": 0.022,
+    "rate_absolutist ~ rate_dx_suicidality": 0.018,
+    "rate_absolutist ~ analytic_thinking": -0.213,
+    "rate_negative_emotion ~ distortions_total": 0.143,
+    "rate_negative_emotion ~ rate_dx_hopelessness": 0.034,
+    "rate_negative_emotion ~ rate_dx_worry_rumination": 0.12,
+    "rate_negative_emotion ~ rate_dx_emptiness": 0.166,
+    "rate_negative_emotion ~ rate_dx_suicidality": 0.07,
+    "rate_negative_emotion ~ analytic_thinking": -0.324,
+    "distortions_total ~ rate_dx_hopelessness": 0.037,
+    "distortions_total ~ rate_dx_worry_rumination": 0.172,
+    "distortions_total ~ rate_dx_emptiness": 0.017,
+    "distortions_total ~ rate_dx_suicidality": -0.05,
+    "distortions_total ~ analytic_thinking": -0.14,
+    "rate_dx_hopelessness ~ rate_dx_worry_rumination": 0.004,
+    "rate_dx_hopelessness ~ rate_dx_emptiness": 0.072,
+    "rate_dx_hopelessness ~ rate_dx_suicidality": 0.131,
+    "rate_dx_hopelessness ~ analytic_thinking": -0.073,
+    "rate_dx_worry_rumination ~ rate_dx_emptiness": 0.05,
+    "rate_dx_worry_rumination ~ rate_dx_suicidality": -0.026,
+    "rate_dx_worry_rumination ~ analytic_thinking": -0.121,
+    "rate_dx_emptiness ~ rate_dx_suicidality": 0.208,
+    "rate_dx_emptiness ~ analytic_thinking": -0.068,
+    "rate_dx_suicidality ~ analytic_thinking": -0.02
+  }
+}
